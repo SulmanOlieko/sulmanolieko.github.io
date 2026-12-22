@@ -120,6 +120,7 @@ h2::after {
   position: relative;
   overflow: hidden;
   margin-bottom: 2rem !important;
+  z-index: 1 !important;
 }
 
 .pub-card:hover {
